@@ -1,0 +1,8 @@
+# Day 7 — Docker Containerisation Lab
+# Required Python packages for the credit scoring API
+
+flask==3.0.3
+joblib==1.4.2
+numpy==1.26.4
+scikit-learn==1.5.2
+gunicorn==22.0.0

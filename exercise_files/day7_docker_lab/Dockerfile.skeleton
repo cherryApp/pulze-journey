@@ -1,0 +1,42 @@
+# =============================================================================
+# Day 7 — Docker Containerisation Lab
+# =============================================================================
+# YOUR TASK: Complete this Dockerfile to containerise the credit scoring API.
+#
+# Requirements:
+#   1. Use an official Python base image (slim variant recommended)
+#   2. Set a working directory inside the container
+#   3. Copy and install the Python dependencies
+#   4. Copy the application code and model file
+#   5. Expose the correct port
+#   6. Use a production-grade server (gunicorn) to run the app
+#
+# Hints:
+#   - The app runs on port 5000 by default
+#   - gunicorn command: gunicorn --bind 0.0.0.0:5000 app:app
+#   - Think about layer caching: what should you COPY first?
+#
+# When you're done, build and test:
+#   docker build -t credit-scorer .
+#   docker run -p 5000:5000 credit-scorer
+#   curl http://localhost:5000/health
+# =============================================================================
+
+# Step 1: Choose a base image
+# FROM ???
+
+# Step 2: Set the working directory
+# WORKDIR ???
+
+# Step 3: Copy dependency file and install
+# COPY ??? .
+# RUN ???
+
+# Step 4: Copy application code and model
+# COPY ??? .
+
+# Step 5: Expose the port
+# EXPOSE ???
+
+# Step 6: Define the startup command
+# CMD ???

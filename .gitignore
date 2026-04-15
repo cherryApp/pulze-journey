@@ -1,0 +1,77 @@
+# ============================================================================
+# Pulze Journey — Student Repository
+# ============================================================================
+
+# --- OS cruft ---
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+miniconda3/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs ---
+*.log
+
+# --- Secrets ---
+.env
+.env.*
+credentials.json
+secrets.json
+*.key
+*.pem
+
+# --- Notebook runtime artifacts ---
+# Dataset files generated at runtime — do NOT commit (recreate on each run)
+notebooks/*/datasets/*.png
+notebooks/*/datasets/*.wav
+notebooks/*/datasets/fsdd.zip
+notebooks/*/datasets/fsdd_recordings/
+notebooks/*/datasets/document_images/
+notebooks/*/datasets/synthetic_audio/
+
+# MLflow tracking
+mlruns/
+*.mlflow
+
+# Student work outputs
+notebooks/**/my_imputed_result.csv
+notebooks/**/*_result.csv
+notebooks/**/model_reference_stats.csv
+notebooks/**/*.pkl
+!exercise_files/day7_docker_lab/final_model.pkl
+
+# Docker lab — student's own Dockerfile shouldn't be committed
+exercise_files/day7_docker_lab/Dockerfile
+!exercise_files/day7_docker_lab/Dockerfile.skeleton
+
+# ============================================================================
+# TRAINER-ONLY FILES — must NEVER appear in this repo
+# ============================================================================
+**/credit_scoring_master_truth.csv
+**/*master_truth*.csv
+**/Dockerfile.solution

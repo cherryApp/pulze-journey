@@ -1,0 +1,38 @@
+name: pulze-journey
+channels:
+  - defaults
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - jupyterlab
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - scipy
+  - statsmodels
+  - pip
+  # PyTorch (CPU — works on any machine, no CUDA/ROCm needed)
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cpuonly
+  - pip:
+    # NLP (Day 5)
+    - spacy
+    - transformers
+    - tokenizers
+    # Image processing (Day 5)
+    - opencv-python-headless
+    # Audio (Day 5)
+    - librosa
+    - soundfile
+    # MLOps (Day 7)
+    - mlflow
+    - evidently
+    - flask
+    # Utilities
+    - openpyxl
+    - nbformat

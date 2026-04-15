@@ -1,0 +1,35 @@
+name: pulze-journey
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - jupyterlab
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - scipy
+  - statsmodels
+  - pip
+  - pip:
+    # Deep Learning (Day 4)
+    - tensorflow>=2.12
+    - keras
+    # NLP (Day 5)
+    - spacy
+    - transformers
+    - tokenizers
+    # Image processing (Day 5)
+    - opencv-python-headless
+    # Audio (Day 5)
+    - librosa
+    - soundfile
+    # MLOps (Day 7)
+    - mlflow
+    - evidently
+    - flask
+    # Utilities
+    - openpyxl
+    - nbformat
