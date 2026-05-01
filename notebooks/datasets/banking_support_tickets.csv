@@ -1,0 +1,501 @@
+ticket_id,text,category,priority
+1,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,card,low
+2,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,medium
+3,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,critical
+4,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,high
+5,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,medium
+6,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,critical
+7,Mortgage payment failed due to insufficient funds but I had enough balance???,account,low
+8,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,critical
+9,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,medium
+10,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,high
+11,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,transfer,high
+12,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,high
+13,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,account,medium
+14,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",card,medium
+15,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,high
+16,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,low
+17,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,critical
+18,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,high
+19,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,low
+20,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,card,high
+21,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,medium
+22,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,high
+23,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,high
+24,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,low
+25,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,medium
+26,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,account,critical
+27,Mortgage payment failed due to insufficient funds but I had enough balance???,card,medium
+28,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,medium
+29,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,medium
+30,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,medium
+31,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",transfer,medium
+32,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,medium
+33,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,low
+34,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,medium
+35,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,low
+36,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,low
+37,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,card,low
+38,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,low
+39,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,account,medium
+40,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,medium
+41,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,high
+42,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,low
+43,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,high
+44,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",other,high
+45,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,medium
+46,Mortgage payment failed due to insufficient funds but I had enough balance???,card,critical
+47,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,critical
+48,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,low
+49,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,medium
+50,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,critical
+51,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,account,high
+52,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,low
+53,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,card,high
+54,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,high
+55,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,high
+56,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,high
+57,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,high
+58,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,low
+59,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,low
+60,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,medium
+61,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,critical
+62,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,medium
+63,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",payment,medium
+64,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,medium
+65,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,medium
+66,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,card,high
+67,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,high
+68,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,account,medium
+69,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,medium
+70,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,medium
+71,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,medium
+72,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,medium
+73,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,medium
+74,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,medium
+75,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,low
+76,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",card,low
+77,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,medium
+78,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,medium
+79,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,medium
+80,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,high
+81,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,medium
+82,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,low
+83,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,high
+84,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,other,medium
+85,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,high
+86,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,medium
+87,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,critical
+88,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,high
+89,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,high
+90,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,high
+91,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,low
+92,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,payment,low
+93,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,high
+94,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,medium
+95,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,payment,high
+96,Mortgage payment failed due to insufficient funds but I had enough balance???,transfer,low
+97,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,medium
+98,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",transfer,medium
+99,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,card,medium
+100,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,medium
+101,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,medium
+102,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,medium
+103,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,card,medium
+104,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,medium
+105,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,payment,high
+106,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,low
+107,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,card,medium
+108,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,medium
+109,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,high
+110,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,medium
+111,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,high
+112,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,critical
+113,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,medium
+114,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,low
+115,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,medium
+116,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,low
+117,Mortgage payment failed due to insufficient funds but I had enough balance???,account,medium
+118,Mortgage payment failed due to insufficient funds but I had enough balance???,login,critical
+119,Mortgage payment failed due to insufficient funds but I had enough balance???,card,low
+120,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,low
+121,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,low
+122,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,high
+123,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,medium
+124,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,low
+125,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,payment,critical
+126,Mortgage payment failed due to insufficient funds but I had enough balance???,account,high
+127,Mortgage payment failed due to insufficient funds but I had enough balance???,account,low
+128,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,medium
+129,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,high
+130,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,medium
+131,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,low
+132,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",other,low
+133,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,low
+134,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,account,high
+135,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,critical
+136,Mortgage payment failed due to insufficient funds but I had enough balance???,account,low
+137,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,low
+138,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,low
+139,Mortgage payment failed due to insufficient funds but I had enough balance???,account,low
+140,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,high
+141,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,medium
+142,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,medium
+143,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,low
+144,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",card,medium
+145,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,medium
+146,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,high
+147,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",other,low
+148,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,high
+149,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,payment,medium
+150,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,low
+151,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,medium
+152,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,high
+153,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",transfer,critical
+154,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,medium
+155,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,medium
+156,Mortgage payment failed due to insufficient funds but I had enough balance???,card,critical
+157,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,medium
+158,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,low
+159,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",other,critical
+160,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,low
+161,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,medium
+162,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,low
+163,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,card,low
+164,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,medium
+165,Mortgage payment failed due to insufficient funds but I had enough balance???,card,high
+166,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,low
+167,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,low
+168,Mortgage payment failed due to insufficient funds but I had enough balance???,account,low
+169,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,medium
+170,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,other,critical
+171,Mortgage payment failed due to insufficient funds but I had enough balance???,account,medium
+172,Mortgage payment failed due to insufficient funds but I had enough balance???,transfer,medium
+173,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,transfer,high
+174,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,medium
+175,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,low
+176,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,low
+177,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,medium
+178,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,medium
+179,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,medium
+180,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,high
+181,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,medium
+182,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",transfer,medium
+183,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,medium
+184,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,medium
+185,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,high
+186,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,medium
+187,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,low
+188,Mortgage payment failed due to insufficient funds but I had enough balance???,other,high
+189,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,medium
+190,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,medium
+191,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,medium
+192,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,medium
+193,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,high
+194,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,low
+195,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,medium
+196,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,low
+197,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",card,high
+198,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,low
+199,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,high
+200,Mortgage payment failed due to insufficient funds but I had enough balance???,transfer,medium
+201,Mortgage payment failed due to insufficient funds but I had enough balance???,card,high
+202,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,critical
+203,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",transfer,high
+204,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,high
+205,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,medium
+206,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,medium
+207,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,low
+208,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,low
+209,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,medium
+210,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,medium
+211,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,medium
+212,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,medium
+213,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,high
+214,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,medium
+215,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",card,high
+216,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,high
+217,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,account,critical
+218,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",other,medium
+219,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,high
+220,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,critical
+221,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,critical
+222,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,low
+223,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,medium
+224,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,medium
+225,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,account,low
+226,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,medium
+227,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,high
+228,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,account,high
+229,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,low
+230,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,transfer,high
+231,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,medium
+232,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,high
+233,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,critical
+234,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,medium
+235,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,medium
+236,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,high
+237,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,medium
+238,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,low
+239,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,high
+240,Mortgage payment failed due to insufficient funds but I had enough balance???,transfer,medium
+241,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,high
+242,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,medium
+243,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,high
+244,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,login,low
+245,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,critical
+246,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,high
+247,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,low
+248,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,other,medium
+249,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,critical
+250,Mortgage payment failed due to insufficient funds but I had enough balance???,card,medium
+251,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,low
+252,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,medium
+253,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,medium
+254,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,high
+255,Mortgage payment failed due to insufficient funds but I had enough balance???,other,medium
+256,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,account,medium
+257,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,low
+258,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,medium
+259,Mortgage payment failed due to insufficient funds but I had enough balance???,login,medium
+260,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,low
+261,Mortgage payment failed due to insufficient funds but I had enough balance???,other,critical
+262,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",payment,medium
+263,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,medium
+264,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,high
+265,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,medium
+266,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,high
+267,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,account,medium
+268,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,low
+269,Mortgage payment failed due to insufficient funds but I had enough balance???,other,medium
+270,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,medium
+271,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,high
+272,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,payment,low
+273,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,low
+274,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,low
+275,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,low
+276,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,payment,high
+277,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,low
+278,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,medium
+279,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,medium
+280,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",other,medium
+281,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,high
+282,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",payment,medium
+283,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,high
+284,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,medium
+285,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,medium
+286,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,critical
+287,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,low
+288,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,low
+289,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,high
+290,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,low
+291,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,high
+292,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,medium
+293,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,critical
+294,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,high
+295,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,medium
+296,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,critical
+297,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,medium
+298,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,other,critical
+299,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,low
+300,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,card,medium
+301,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,low
+302,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,medium
+303,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,low
+304,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,high
+305,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,high
+306,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,critical
+307,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,low
+308,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,medium
+309,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,medium
+310,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,medium
+311,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,account,medium
+312,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,medium
+313,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,other,high
+314,Mortgage payment failed due to insufficient funds but I had enough balance???,card,medium
+315,Mortgage payment failed due to insufficient funds but I had enough balance???,card,medium
+316,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,low
+317,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,low
+318,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,low
+319,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,critical
+320,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",transfer,low
+321,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,low
+322,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,other,medium
+323,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,high
+324,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,critical
+325,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,high
+326,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",payment,medium
+327,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,medium
+328,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,low
+329,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,critical
+330,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,high
+331,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,card,medium
+332,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,high
+333,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",other,high
+334,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,medium
+335,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,critical
+336,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,other,critical
+337,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,medium
+338,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,account,medium
+339,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,account,low
+340,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",other,medium
+341,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,card,low
+342,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,medium
+343,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",account,critical
+344,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,medium
+345,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,medium
+346,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,medium
+347,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,low
+348,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,high
+349,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,low
+350,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,account,low
+351,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",card,medium
+352,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,payment,high
+353,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,high
+354,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,low
+355,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,medium
+356,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,medium
+357,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,medium
+358,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,account,medium
+359,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",payment,medium
+360,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,medium
+361,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,transfer,medium
+362,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,high
+363,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,medium
+364,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,medium
+365,Mortgage payment failed due to insufficient funds but I had enough balance???,login,medium
+366,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,account,medium
+367,Mortgage payment failed due to insufficient funds but I had enough balance???,login,high
+368,Mortgage payment failed due to insufficient funds but I had enough balance???,other,medium
+369,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,medium
+370,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,high
+371,Mortgage payment failed due to insufficient funds but I had enough balance???,card,medium
+372,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",card,medium
+373,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,high
+374,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,medium
+375,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,other,medium
+376,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,transfer,critical
+377,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",transfer,low
+378,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,low
+379,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,medium
+380,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",card,critical
+381,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,card,low
+382,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,low
+383,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,low
+384,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,low
+385,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,low
+386,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",card,medium
+387,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,medium
+388,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,low
+389,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,medium
+390,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,low
+391,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,transfer,medium
+392,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,medium
+393,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,high
+394,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,low
+395,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,medium
+396,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,low
+397,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,high
+398,Mortgage payment failed due to insufficient funds but I had enough balance???,login,high
+399,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,payment,medium
+400,Mortgage payment failed due to insufficient funds but I had enough balance???,transfer,low
+401,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,account,critical
+402,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",other,low
+403,Mortgage payment failed due to insufficient funds but I had enough balance???,account,low
+404,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,payment,medium
+405,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,other,low
+406,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,account,critical
+407,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,high
+408,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,low
+409,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,medium
+410,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,account,critical
+411,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,payment,high
+412,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",payment,medium
+413,Mortgage payment failed due to insufficient funds but I had enough balance???,other,critical
+414,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,critical
+415,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,high
+416,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,low
+417,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,medium
+418,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,high
+419,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,low
+420,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,high
+421,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,payment,low
+422,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,card,low
+423,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,login,medium
+424,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,transfer,low
+425,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,critical
+426,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,high
+427,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",account,high
+428,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",transfer,medium
+429,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",other,low
+430,Mortgage payment failed due to insufficient funds but I had enough balance???,account,medium
+431,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,login,medium
+432,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,account,medium
+433,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,low
+434,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,medium
+435,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,medium
+436,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",card,critical
+437,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,high
+438,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,card,medium
+439,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,medium
+440,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,high
+441,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,low
+442,Mortgage payment failed due to insufficient funds but I had enough balance???,account,high
+443,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",other,high
+444,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,card,medium
+445,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,card,medium
+446,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,payment,low
+447,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,medium
+448,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,low
+449,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,account,high
+450,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,payment,low
+451,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",payment,medium
+452,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",other,critical
+453,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",account,high
+454,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,low
+455,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,low
+456,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,low
+457,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,medium
+458,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,low
+459,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,medium
+460,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,critical
+461,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,transfer,low
+462,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,high
+463,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,card,critical
+464,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",payment,low
+465,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",login,high
+466,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,account,medium
+467,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,transfer,critical
+468,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",other,medium
+469,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,account,medium
+470,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,payment,medium
+471,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,transfer,high
+472,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",card,high
+473,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,account,medium
+474,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",payment,high
+475,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",login,low
+476,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",other,low
+477,"Suspicious transaction of $3,500 at AMAZON.COM on my debit card ending 4521",transfer,low
+478,Mortgage payment failed due to insufficient funds but I had enough balance???,account,medium
+479,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,account,low
+480,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,card,critical
+481,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,card,low
+482,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,login,medium
+483,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,other,low
+484,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,login,high
+485,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,payment,critical
+486,Mortgage payment failed due to insufficient funds but I had enough balance???,payment,medium
+487,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,login,high
+488,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,low
+489,"When will my new Visa Gold card arrive? Applied 2 weeks ago, ref: APP-2024-0892",login,high
+490,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,low
+491,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,critical
+492,Wire transfer to DE89370400440532013000 stuck in pending for 3 business days,transfer,low
+493,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,medium
+494,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,card,high
+495,Unable to login to mobile banking app since yesterday. Error code: AUTH_403,other,low
+496,ATM ate my card at Westfield branch. Machine ID: ATM-BUD-0034. Need replacement.,other,low
+497,My credit card payment was charged twice on 2024-01-15. Please refund ASAP!!!,other,low
+498,Request to close account #HU29-1234-5678-9012-3456. Moving to competitor.,payment,medium
+499,"Interest rate on my savings account dropped without notification. Was 3.5%, now 2.1%",card,medium
+500,I need to increase my daily transfer limit from 5000 EUR to 10000 EUR,card,low
